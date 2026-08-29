@@ -6,6 +6,7 @@
 
 ## 功能
 
+- 51 粒上蓋、48 粒軸心、33 粒固鎖，粵語／繁中
 - 輸入 BX／UX／CX 型號，即刻睇原裝同賽場改法
 - 固鎖「原裝出自」跟官方盒裝
 - 零件圖鑑（固鎖、軸心、上蓋）有官方產品相
@@ -21,7 +22,7 @@ npm run dev
 
 瀏覽器開 `http://localhost:8080`。
 
-產品相片喺 `public/blades`、`public/ratchets`、`public/bits`。如果 clone 之後相唔齊，用 Grok 入面個 live preview 仍然有完整官方相。
+產品相片喺 `public/blades`（51）、`public/ratchets`（32）、`public/bits`（48），clone 完即有。
 
 ## 技術
 
