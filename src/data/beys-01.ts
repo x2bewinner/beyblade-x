@@ -31,7 +31,7 @@ export const BEYS_PART_1: Bey[] = [
       rec("3-70", "J", "attack", "電擊", "彈性衝擊流。", "漢謚交流賽亞軍"),
       rec("6-60", "LR", "attack", "低衝刺", "六突低位。", "木蘭盃殿軍"),
     ],
-    why: "BX 系列現役 T0。38.5g 重、接觸面凶。原裝 GF 太溫吞，換 R 之後先係殺器。固鎖 9-60 已經好好，想再猛就改 7-60。",
+    why: "BX 系列現役 T0。38.5g 重、接觸面兇。原裝 GF 太溫吞，換 R 之後先係殺器。固鎖 9-60 已經好好，想再猛就改 7-60。",
     tips: [
       "最平改法：只換一粒 R 軸，9-60 留住。",
       "發射向外擦軌，等佢自己 X 衝。",
@@ -85,7 +85,7 @@ export const BEYS_PART_1: Bey[] = [
     id: "weiss-tiger",
     code: "BX-33",
     codes: ["BX-33"],
-    nameZh: "皝戰猛虎",
+    nameZh: "皓戰猛虎",
     nameEn: "Weiss Tiger",
     aliases: ["weiss tiger", "白虎", "猛虎"],
     series: "BX",
