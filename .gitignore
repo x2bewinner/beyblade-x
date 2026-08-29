@@ -1,6 +1,7 @@
 node_modules/
 .tanstack/
 .vercel/
+.wrangler/
 .output/
 .grok/
 artifacts/
