@@ -10,7 +10,7 @@ export const BITS: BitPart[] = [
     tip: "flat",
     height: "標準",
     gear: "12T",
-    use: "基本攻擊軸。平底容易上 X 軌爆氣，但唔夠 Rush 積極，新手入門啾用。",
+    use: "基本攻擊軸。平底容易上 X 軌爆氣，但唔夠 Rush 積極，新手入門啱用。",
     look: "圓柱平底，接觸面闊而平",
   },
   {
@@ -46,7 +46,7 @@ export const BITS: BitPart[] = [
     tip: "wide-flat",
     height: "標準",
     gear: "10T",
-    use: "2026 攻擊軸王者之一。闊平底超易上軌，爆氣率極高。鳳凰、鯛鯊、天馬都成日見。",
+    use: "2026 攻擊軸王者之一。闊平底超易上軌，爆氣率極高。鳳凰、鮫鯊、天馬都成日見。",
     look: "特別闊嘅平底，齒數較少",
   },
   {
@@ -124,13 +124,13 @@ export const BITS: BitPart[] = [
   {
     id: "K",
     code: "K",
-    nameZh: "踢蹄",
+    nameZh: "踢蹴",
     nameEn: "Kick",
     type: "balance",
     tip: "kick",
     height: "中等",
     gear: "12T",
-    use: "鯛鯊狂鰭熱門軸。平底加彈性，撞完會彈開再衝，爆氣率極高。",
+    use: "鮫鯊狂鱗熱門軸。平底加彈性，撞完會彈開再衝，爆氣率極高。",
     look: "平底帶橡膠感斜切",
   },
   {
@@ -292,7 +292,7 @@ export const BITS: BitPart[] = [
   {
     id: "W",
     code: "W",
-    nameZh: "楕形",
+    nameZh: "楔形",
     nameEn: "Wedge",
     type: "defense",
     tip: "wedge",
@@ -323,7 +323,7 @@ export const BITS: BitPart[] = [
     height: "標準",
     gear: "12T",
     use: "2026 持久頂配之一。波子自由轉，摩擦極低。魔導神杖、銀狼常用。",
-    look: "波子困哉套筒入面，睇到會自己轉",
+    look: "波子困喺套筒入面，睇到會自己轉",
   },
   {
     id: "GB",
@@ -454,7 +454,7 @@ export const BITS: BitPart[] = [
     tip: "unite",
     height: "標準",
     gear: "12T",
-    use: "皝戰猛虎原裝。橡膠環加尖底，抓地同穩定兼備。",
+    use: "皓戰猛虎原裝。橡膠環加尖底，抓地同穩定兼備。",
     look: "尖底外圍一圈橡膠",
   },
   {
@@ -478,7 +478,7 @@ export const BITS: BitPart[] = [
     tip: "disc",
     height: "偏高",
     gear: "12T",
-    use: "惡魔戰鎗 M-85 搭配。加重慣性盤，打重量戰。",
+    use: "惡魔戰鎚 M-85 搭配。加重慣性盤，打重量戰。",
     look: "厚重圓盤底",
   },
   {
@@ -514,7 +514,7 @@ export const BITS: BitPart[] = [
     tip: "kick",
     height: "可變",
     gear: "12T",
-    use: "錐形加踢蹄彈性，均衡偏攻。",
+    use: "錐形加踢蹴彈性，均衡偏攻。",
     look: "錐底帶彈性斜切",
   },
   {
@@ -532,14 +532,14 @@ export const BITS: BitPart[] = [
   {
     id: "WW",
     code: "WW",
-    nameZh: "壁楕",
+    nameZh: "壁楔",
     nameEn: "Wall Wedge",
     type: "stamina",
     tip: "wedge",
     height: "標準",
     gear: "12T",
     use: "榮耀戰神持久改法之一。",
-    look: "楕形偏壁",
+    look: "楔形偏壁",
   },
   {
     id: "Nr",
@@ -550,7 +550,7 @@ export const BITS: BitPart[] = [
     tip: "needle",
     height: "標準",
     gear: "10T",
-    use: "鯛鯊狂鰭賽場有用。針同衝刺混合，走位靈活。",
+    use: "鮫鯊狂鱗賽場有用。針同衝刺混合，走位靈活。",
     look: "尖針但齒數似 Rush",
   },
   {
