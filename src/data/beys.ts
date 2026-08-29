@@ -1,18 +1,27 @@
 import type { Bey } from "./types";
+import { BEYS_PART_0 } from "./beys-00";
+import { BEYS_PART_1 } from "./beys-01";
+import { BEYS_PART_2 } from "./beys-02";
+import { BEYS_PART_3 } from "./beys-03";
+import { BEYS_PART_4 } from "./beys-04";
 
-/**
- * Beyblade catalog dataset.
- *
- * The full hand-authored catalog (top names, tiers, recommended ratchet/bit
- * combos, blade themes, photo paths) was not included in the GitHub export.
- * This is a typed placeholder so the app builds and deploys; the home, detail,
- * and parts pages render empty until the real entries are added here.
- */
-export const BEYS: Bey[] = [];
+export const BEYS: Bey[] = [
+  ...BEYS_PART_0,
+  ...BEYS_PART_1,
+  ...BEYS_PART_2,
+  ...BEYS_PART_3,
+  ...BEYS_PART_4,
+];
 
-export const BEY_MAP: Record<string, Bey> = Object.fromEntries(
-  BEYS.map((bey) => [bey.id, bey]),
-);
+export const BEY_MAP: Record<string, Bey> = Object.fromEntries(BEYS.map((b) => [b.id, b]));
 
-/** IDs surfaced in the "featured" rails on the home page. */
-export const FEATURED_IDS: string[] = [];
+export const FEATURED_IDS = [
+  "phoenix-wing",
+  "wizard-rod",
+  "shark-scale",
+  "aero-pegasus",
+  "cobalt-dragoon",
+  "clock-illusion",
+  "dran-buster",
+  "imperial-might",
+];
