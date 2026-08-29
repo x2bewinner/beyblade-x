@@ -7,7 +7,7 @@ export const RATCHETS: RatchetPart[] = [
     bumps: 1,
     height: 50,
     nameZh: "一突超矮",
-    use: "最矮固鎖之一。攻擊神器，撞點極低，鳳凰、鯛鯊、天馬賽場常見。爆發易但好易爆。",
+    use: "最矮固鎖之一。攻擊神器，撞點極低，鳳凰、鮫鯊、天馬賽場常見。爆發易但好易爆。",
     tier: "X",
   },
   {
@@ -70,7 +70,7 @@ export const RATCHETS: RatchetPart[] = [
     bumps: 3,
     height: 70,
     nameZh: "三突偏高",
-    use: "惡魔戰鎗、空力天馬、隕星龍騎士原裝。中高身攻擊。",
+    use: "惡魔戰鎚、空力天馬、隕星龍騎士原裝。中高身攻擊。",
     tier: "A",
   },
   {
@@ -97,7 +97,7 @@ export const RATCHETS: RatchetPart[] = [
     bumps: 4,
     height: 50,
     nameZh: "四突超矮",
-    use: "鯛鯊狂鱗、蒼龍突擊原裝。極矮四突，抗爆同低位兼備。",
+    use: "鮫鯊狂鱗、蒼龍突擊原裝。極矮四突，抗爆同低位兼備。",
     tier: "S",
   },
   {
@@ -205,7 +205,7 @@ export const RATCHETS: RatchetPart[] = [
     bumps: 7,
     height: 60,
     nameZh: "七突標準",
-    use: "雄獅德峰原裝，亦係 2026 攻擊神固鎖。七突極抗爆，配 R／LR 打鳳凰、鯛鯊。",
+    use: "雄獅巔峰原裝，亦係 2026 攻擊神固鎖。七突極抗爆，配 R／LR 打鳳凰、鮫鯊。",
     tier: "X",
   },
   {
@@ -268,7 +268,7 @@ export const RATCHETS: RatchetPart[] = [
     bumps: 0,
     height: 60,
     nameZh: "零突標準",
-    use: "戰狼獵獲原裝。無突齒，幾乎一撞就爆，極限攻擊用。",
+    use: "戰狼狩獵原裝。無突齒，幾乎一撞就爆，極限攻擊用。",
     tier: "S",
   },
   {
@@ -286,7 +286,7 @@ export const RATCHETS: RatchetPart[] = [
     bumps: "M",
     height: 85,
     nameZh: "金屬超高",
-    use: "三角強襲原裝。極重極高，重量轗壓向。",
+    use: "三角強襲原裝。極重極高，重量輾壓向。",
     tier: "A",
   },
   {
@@ -310,7 +310,7 @@ type RatchetSource = { code: string; nameZh: string; beyId?: string };
  * Collabs, prize recolors, and booster consolation prizes are omitted.
  */
 const RATCHET_SOURCES: Record<string, RatchetSource[]> = {
-  "0-60": [{ code: "CX-10", nameZh: "戰狼獵獲" }],
+  "0-60": [{ code: "CX-10", nameZh: "戰狼狩獵" }],
   "0-70": [{ code: "UX-14", nameZh: "天蠍長矛", beyId: "scorpio-spear" }],
   "1-50": [{ code: "CX-13", nameZh: "龍王閃擊" }],
   "1-60": [
@@ -323,11 +323,11 @@ const RATCHET_SOURCES: Record<string, RatchetSource[]> = {
   "2-70": [{ code: "UX-09", nameZh: "武士星劍", beyId: "samurai-saber" }],
   "3-60": [
     { code: "BX-01", nameZh: "蒼龍神劍", beyId: "dran-sword" },
-    { code: "BX-14", nameZh: "鯛鯊鋒鰭", beyId: "shark-edge" },
-    { code: "BX-33", nameZh: "皝戰猛虎", beyId: "weiss-tiger" },
+    { code: "BX-14", nameZh: "鮫鯊鋒鰭", beyId: "shark-edge" },
+    { code: "BX-33", nameZh: "皓戰猛虎", beyId: "weiss-tiger" },
   ],
   "3-70": [
-    { code: "UX-02", nameZh: "惡魔戰鎗", beyId: "hells-hammer" },
+    { code: "UX-02", nameZh: "惡魔戰鎚", beyId: "hells-hammer" },
     { code: "UX-00", nameZh: "空力天馬", beyId: "aero-pegasus" },
     { code: "UX-17", nameZh: "隕星龍騎士", beyId: "meteor-dragoon" },
   ],
@@ -338,7 +338,7 @@ const RATCHET_SOURCES: Record<string, RatchetSource[]> = {
   ],
   "3-85": [{ code: "UX-10", nameZh: "騎士圓甲", beyId: "knight-mail" }],
   "4-50": [
-    { code: "UX-15", nameZh: "鯛鯊狂鱗", beyId: "shark-scale" },
+    { code: "UX-15", nameZh: "鮫鯊狂鱗", beyId: "shark-scale" },
     { code: "BX-49", nameZh: "蒼龍突擊", beyId: "dran-assault" },
   ],
   "4-55": [{ code: "CX-02", nameZh: "魔導至尊", beyId: "wizard-arc" }],
@@ -374,7 +374,7 @@ const RATCHET_SOURCES: Record<string, RatchetSource[]> = {
   ],
   "6-70": [{ code: "BX-45", nameZh: "武士魂斬", beyId: "samurai-calibur" }],
   "6-80": [{ code: "CX-03", nameZh: "英仙幽暗" }],
-  "7-60": [{ code: "UX-06", nameZh: "雄獅德峰", beyId: "leon-crest" }],
+  "7-60": [{ code: "UX-06", nameZh: "雄獅巔峰", beyId: "leon-crest" }],
   "7-70": [
     { code: "UX-10", nameZh: "騎士圓甲套組" },
     { code: "BX-46", nameZh: "戰羊阻截" },
